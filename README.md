@@ -25,7 +25,7 @@
 <a id="online-supplemental-material"></a>
 ## 📄 Online Supplemental Material
 
-- **PDF**: [`supplement/supplement.pdf`](./supplement.pdf)
+- **PDF**: [`supplement.pdf`](./supplement.pdf)
 
 | Supp. Section | Main Paper Section | Contents |
 | :--- | :--- | :--- |
@@ -553,7 +553,7 @@ For questions about the survey, paper suggestions, or collaboration inquiries, p
 *Jiadong Xie, Yingfan Liu, and Jeffrey Xu Yu*  
 *ACM Computing Surveys (CSUR), Under Revision (2026)*  
 - **Survey Preprint**: [engrXiv (DOI: 10.31224/7009)](https://doi.org/10.31224/7009) · [PDF](https://xiejiadong.github.io/files/paper/vector_survey.pdf)
-- **Online Supplemental Material**: [`supplement/supplement.pdf`](./supplement.pdf)
+- **Online Supplemental Material**: [`supplement.pdf`](./supplement.pdf)
 - **VLDB 2026 Tutorial & Slides**: [vdb-query-processing.github.io](https://vdb-query-processing.github.io/)
 
 If you find this survey or reading list helpful in your research, please consider citing:
