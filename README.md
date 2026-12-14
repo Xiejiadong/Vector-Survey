@@ -3,7 +3,6 @@
 # A Survey on Query Processing in Vector Databases
 
 [![ACM CSUR](https://img.shields.io/badge/ACM%20CSUR-Under%20Revision-blue)](#our-paper)
-[![Preprint](https://img.shields.io/badge/Preprint-engrXiv%20DOI-red)](https://doi.org/10.31224/7009)
 [![Supplemental Material](https://img.shields.io/badge/Supplemental%20Material-PDF-brightgreen)](./supplement.pdf)
 [![VLDB 2026 Tutorial](https://img.shields.io/badge/VLDB%202026-Tutorial%20%26%20Slides-purple)](https://vdb-query-processing.github.io/)
 [![Reading List](https://img.shields.io/badge/Reading%20List-155%20Papers-orange)](#reading-list)
