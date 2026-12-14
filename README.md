@@ -9,9 +9,9 @@
 [![Reading List](https://img.shields.io/badge/Reading%20List-155%20Papers-orange)](#reading-list)
 [![License: MIT](https://img.shields.io/badge/License-MIT-lightgrey)](./LICENSE)
 
-[**Jiadong Xie**](https://xiejiadong.github.io/)<sup>1</sup>, [**Yingfan Liu**](https://web.xidian.edu.cn/liuyingfan/en/index.html)<sup>2</sup>, [**Jeffrey Xu Yu**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YU-JEFFREYXU/jeffreyxuyu)<sup>3</sup>
-<sup>1</sup>The Chinese University of Hong Kong
-<sup>2</sup>Xidian University
+[**Jiadong Xie**](https://xiejiadong.github.io/)<sup>1</sup>, [**Yingfan Liu**](https://web.xidian.edu.cn/liuyingfan/en/index.html)<sup>2</sup>, [**Jeffrey Xu Yu**](https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YU-JEFFREYXU/jeffreyxuyu)<sup>3</sup>   
+<sup>1</sup>The Chinese University of Hong Kong   
+<sup>2</sup>Xidian University   
 <sup>3</sup>The Hong Kong University of Science and Technology (Guangzhou)
 
 *High-dimensional vectors have become a fundamental data representation for modern AI, RAG, and agentic systems. Beyond classical approximate nearest neighbor (ANN) search, real-world vector databases increasingly process filtered similarity search, multi-vector similarity search, and similarity join. This repository accompanies our ACM Computing Surveys manuscript and VLDB 2026 tutorial, hosting the **Online Supplemental Material (`supplement.pdf`)**, tutorial slides, unified taxonomy, curated reading list with direct DOI/paper links, and benchmark references.*
