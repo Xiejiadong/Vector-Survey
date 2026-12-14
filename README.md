@@ -231,7 +231,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 ### Similarity Search
 
 <a id="rl-pg-design"></a>
-<details>
+<details open>
 <summary><strong>Proximity Graph: Index Design & Construction (Sec. 3.1.1–3.1.2, Supp. S1)</strong> (19 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-nn-descent"></a>**NN-Descent**: [NNDES: A Library for Efficient K-NN Graph Construction](https://code.google.com/archive/p/nndes/) [![System 2011](https://img.shields.io/badge/System%202011-lightgrey)](https://code.google.com/archive/p/nndes/) — KNNG
@@ -257,7 +257,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-pg-scalability"></a>
-<details>
+<details open>
 <summary><strong>Proximity Graph: Scalability & Acceleration (Sec. 3.1.3, Supp. S2 & Table S1)</strong> (24 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-starling"></a>**Starling**: [Starling: An I/O-Efficient Disk-Resident Graph Index Framework for High-Dimensional Vector Similarity Search on Data Segment](https://arxiv.org/abs/2401.02116v3) [![SIGMOD 2024](https://img.shields.io/badge/SIGMOD%202024-blue)](https://arxiv.org/abs/2401.02116v3) — Disk-resident layout & block search
@@ -288,7 +288,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-pg-maintenance-tuning"></a>
-<details>
+<details open>
 <summary><strong>Proximity Graph: Dynamic Maintenance & Parameter Tuning (Sec. 3.1.4–3.1.5, Supp. S3–S4)</strong> (8 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-freshdiskann"></a>**FreshDiskANN**: [FreshDiskANN: A Fast and Accurate Graph-Based ANN Index for Streaming Similarity Search](https://arxiv.org/abs/2105.09613) [![arXiv 2021](https://img.shields.io/badge/arXiv%202021-red)](https://arxiv.org/abs/2105.09613) — In-place deletion repair
@@ -303,7 +303,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-quantization"></a>
-<details>
+<details open>
 <summary><strong>Quantization & Index Hybrids (Sec. 3.2, Supp. S5)</strong> (25 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-faiss-sq4-sq8"></a>**FAISS (SQ4 / SQ8)**: [The faiss library](https://arxiv.org/abs/2401.08281v4) [![IEEE TBD 2025](https://img.shields.io/badge/IEEE%20TBD%202025-blue)](https://arxiv.org/abs/2401.08281v4) — Uniform SQ
@@ -335,7 +335,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-dist-ood-neural-sec-dist"></a>
-<details>
+<details open>
 <summary><strong>Distance Computation, Hard/OOD, Learned Neural, Secure & Distributed Search (Sec. 3.3–3.7, Supp. S6–S8)</strong> (27 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-adsampling"></a>**ADSampling**: [High-Dimensional Approximate Nearest Neighbor Search: with Reliable and Efficient Distance Comparison Operations](https://doi.org/10.1145/3589282) [![SIGMOD 2023](https://img.shields.io/badge/SIGMOD%202023-blue)](https://doi.org/10.1145/3589282) — Randomized dimension-sampling pruning
@@ -371,7 +371,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 ### Filtered Similarity Search
 
 <a id="rl-filtered-universal"></a>
-<details>
+<details open>
 <summary><strong>Universal Index Approaches (Sec. 4.1)</strong> (9 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-milvus"></a>**Milvus**: [Milvus: A Purpose-Built Vector Data Management System](https://doi.org/10.1145/3448016.3457550) [![SIGMOD 2021](https://img.shields.io/badge/SIGMOD%202021-blue)](https://doi.org/10.1145/3448016.3457550) — Hybrid vector database system
@@ -387,7 +387,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-filtered-dedicated"></a>
-<details>
+<details open>
 <summary><strong>Dedicated Index Approaches: Categorical & Numerical Filters (Sec. 4.2)</strong> (15 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-filtered-diskann"></a>**Filtered-DiskANN**: [Filtered-DiskANN: Graph Algorithms for Approximate Nearest Neighbor Search with Filters](https://doi.org/10.1145/3543507.3583552) [![WWW 2023](https://img.shields.io/badge/WWW%202023-blue)](https://doi.org/10.1145/3543507.3583552) — FilteredVamana / StitchedVamana
@@ -411,7 +411,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 ### Multi-Vector Similarity Search
 
 <a id="rl-multi-dense"></a>
-<details>
+<details open>
 <summary><strong>Multi-Dense Vector Search (Sec. 5.1)</strong> (9 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-deg"></a>**DEG**: [DEG: Efficient Hybrid Vector Search Using the Dynamic Edge Navigation Graph](https://doi.org/10.1145/3709679) [![SIGMOD 2025](https://img.shields.io/badge/SIGMOD%202025-blue)](https://doi.org/10.1145/3709679) — One-to-one weighted aggregate graph
@@ -427,7 +427,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-dense-sparse"></a>
-<details>
+<details open>
 <summary><strong>Dense-Sparse Combined Search (Sec. 5.2)</strong> (3 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-onesparse"></a>**OneSparse**: [OneSparse: A Unified System for Multi-index Vector Search](https://doi.org/10.1145/3589335.3648338) [![WWW 2024](https://img.shields.io/badge/WWW%202024-blue)](https://doi.org/10.1145/3589335.3648338) — Joint dense-sparse candidate processing
@@ -439,7 +439,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 ### Similarity Join
 
 <a id="rl-exact-join"></a>
-<details>
+<details open>
 <summary><strong>Exact Similarity Join (Sec. 6.1)</strong> (7 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-r-tree-spatial-join"></a>**R-tree Spatial Join**: [Efficient Processing of Spatial Joins Using R-Trees](https://doi.org/10.1145/170036.170075) [![SIGMOD 1993](https://img.shields.io/badge/SIGMOD%201993-blue)](https://doi.org/10.1145/170036.170075) — Spatial tree index join
@@ -453,7 +453,7 @@ Rather than treating vector workloads as isolated problems, our survey organizes
 </details>
 
 <a id="rl-approx-join"></a>
-<details>
+<details open>
 <summary><strong>Approximate Similarity Join (Sec. 6.2)</strong> (9 papers) · <a href="#overview-taxonomy">↑ Taxonomy</a></summary>
 
 - <a id="paper-lsh-similarity-join"></a>**LSH Similarity Join**: [A Generic Method for Accelerating LSH-Based Similarity Join Processing](https://doi.org/10.1109/icde.2017.21) [![TKDE 2017](https://img.shields.io/badge/TKDE%202017-blue)](https://doi.org/10.1109/icde.2017.21) — Selection-based LSH join
